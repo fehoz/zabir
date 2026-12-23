@@ -1,0 +1,5 @@
+first payment 1032.80, 12 payments, interest 393.58, total paid 12393.58
+   # date            payment   interest    principal       balance
+   1                 1032.80      60.00       972.80      11027.20
+   2                 1032.80      55.14       977.66      10049.54
+   3                 1032.80      50.25       982.55       9066.99
